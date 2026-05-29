@@ -18,6 +18,6 @@
   "homepage": "https://github.com/Emosewaj/stoat-gta6-countdown#readme",
   "dependencies": {
     "stoat.js": "^7.3.5",
-    "ws": "^8.18.3"
+    "ws": "^8.20.1"
   }
 }
